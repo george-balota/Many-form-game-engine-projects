@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28010.2041
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Asteroids", "Asteroids\Asteroids.csproj", "{83DBBEB8-1C7A-4BCD-84D7-67D1D4B8AD60}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{83DBBEB8-1C7A-4BCD-84D7-67D1D4B8AD60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83DBBEB8-1C7A-4BCD-84D7-67D1D4B8AD60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83DBBEB8-1C7A-4BCD-84D7-67D1D4B8AD60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83DBBEB8-1C7A-4BCD-84D7-67D1D4B8AD60}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7DCF329B-F78A-4AFF-8DA7-D5ED6C244E0B}
+	EndGlobalSection
+EndGlobal

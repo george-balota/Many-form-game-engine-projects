@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28010.2041
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoublePend", "DoublePend\DoublePend.csproj", "{1F14E228-FB0C-4224-B779-2FF12DE9987D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F14E228-FB0C-4224-B779-2FF12DE9987D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F14E228-FB0C-4224-B779-2FF12DE9987D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F14E228-FB0C-4224-B779-2FF12DE9987D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F14E228-FB0C-4224-B779-2FF12DE9987D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5BB300EF-203A-4398-B3EE-657D9F952C1F}
+	EndGlobalSection
+EndGlobal
